@@ -1,9 +1,7 @@
 Welcome to the BME282_Intro2Genomics wiki!
 
-# Set up
-* [[WSL]] Windows Subsystems for Linux
-* Mac Terminal
-* [[conda]]
+# Environment set-up
+See [[SetUp]] for details. 
 
-# Basic tools
+# Basic tools for sequence analysis
 * [[NCBI_BLAST]] & [[Diamond]]
