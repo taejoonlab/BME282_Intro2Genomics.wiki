@@ -9,6 +9,9 @@
 # Install conda
 [Conda](https://docs.anaconda.com/) is a cross-platform package management system. I recommend to install [Miniconda](https://docs.anaconda.com/miniconda/), a minimal version of conda system (If you want to install more comprehensive version, you may use [Anaconda](https://www.anaconda.com/download). 
 
+* Tutorial: https://angus.readthedocs.io/en/2019/conda_tutorial.html
+  * [ANGUS workshop at UC Davis](http://ivory.idyll.org/dibsi/ANGUS.html)
+
 * Use the following scripts depending on your machine. 
   * Linux (including WSL): https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
   * Mac (Intel x86): https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86_64.sh
